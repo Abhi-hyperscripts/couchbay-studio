@@ -1,0 +1,1 @@
+var e=`/assets/Inter_700Bold-CGGXExDp.ttf`;export{e as default};
