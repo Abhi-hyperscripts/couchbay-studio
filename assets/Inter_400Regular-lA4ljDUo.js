@@ -1,0 +1,1 @@
+var e=`/assets/Inter_400Regular-C_F0_eS_.ttf`;export{e as default};

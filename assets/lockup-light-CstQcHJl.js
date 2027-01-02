@@ -1,0 +1,1 @@
+var e=`/assets/lockup-light-D6oBu94P.png`;export{e as default};

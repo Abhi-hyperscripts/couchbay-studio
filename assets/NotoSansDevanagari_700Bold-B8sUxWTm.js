@@ -1,0 +1,1 @@
+var e=`/assets/NotoSansDevanagari_700Bold-CC5ONvXq.ttf`;export{e as default};

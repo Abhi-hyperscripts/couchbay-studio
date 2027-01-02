@@ -1,0 +1,1 @@
+var e=`/assets/NotoSansDevanagari_400Regular-DYPkL0SR.ttf`;export{e as default};
